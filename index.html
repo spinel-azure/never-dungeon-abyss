@@ -26,8 +26,13 @@
   <link rel="preload" as="image" href="images/screenshots/bell.avif" type="image/avif">
   <link rel="stylesheet" href="css/ending.css">
   <link rel="stylesheet" href="css/explorer-preview.css">
+  <link rel="preload" as="image" href="assets/splash/spinel_logo.avif">
+  <link rel="stylesheet" href="assets/splash/studio-splash.css">
+  <script defer src="assets/splash/studio-splash.js" data-studio-splash onerror="document.getElementById('studio-splash').hidden = true"></script>
+  <noscript><style>#studio-splash { display: none; }</style></noscript>
 </head>
 <body class="title-active">
+  <div id="studio-splash" data-title="#titleScreen"><canvas width="540" height="960" role="img" aria-label="Spinel Game Studio"></canvas></div>
   <section id="titleScreen" class="title-screen" aria-label="NEVER DUNGEON : ABYSS タイトル画面">
     <h1 class="title-logo">NEVER DUNGEON : ABYSS</h1>
     <p class="title-description">THE MISSING QUEEN AND THE MYSTERIOUS CAT</p>

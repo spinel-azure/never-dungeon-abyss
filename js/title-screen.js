@@ -180,7 +180,7 @@ function startGame(eventName, detail, event) {
 }
 
 function handleTitleKey(event) {
-  if (!titleOpen || event.repeat || event.key === "Unidentified") return;
+  if (titleScreen.inert || !titleOpen || event.repeat || event.key === "Unidentified") return;
   event.stopImmediatePropagation();
   if (prologue.isRunning()) {
     if (["Enter", " ", "x", "X"].includes(event.key)) prologue.handleAction("confirm");
@@ -394,7 +394,7 @@ function fileTimestamp(date) {
 
 window.addEventListener("keydown", handleTitleKey, true);
 window.addEventListener("nda:title-input", event => {
-  if (!titleOpen) return;
+  if (titleScreen.inert || !titleOpen) return;
   const action = event.detail?.action;
   if (prologue.isRunning()) {
     prologue.handleAction(action);
