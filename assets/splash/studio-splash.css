@@ -1,4 +1,5 @@
-#studio-splash { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; background: #fff; touch-action: manipulation; }
+/* The title screen uses z-index: 10000; keep the startup overlay above it. */
+#studio-splash { position: fixed; inset: 0; z-index: 10001; display: grid; place-items: center; background: #fff; touch-action: manipulation; }
 #studio-splash[hidden] { display: none; }
 #studio-splash canvas { width: min(100vw, 56.25vh); width: min(100vw, 56.25dvh); height: auto; image-rendering: pixelated; }
 
